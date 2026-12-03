@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Disha! 👋
 
-<!--
-**dishakshirsagar/dishakshirsagar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Turning Data into Insights
 
-Here are some ideas to get you started:
+I'm an aspiring Data Analyst passionate about exploring data, identifying patterns, and transforming raw data into meaningful insights that support better business decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 **Currently Learning**
+- SQL (MySQL)
+- Python (Pandas, NumPy)
+- Power BI
+- Microsoft Excel
+
+🛠️ **Technical Skills**
+- **Programming:** Python
+- **Database:** MySQL
+- **Data Visualization:** Power BI
+- **Data Analysis:** Excel, Pandas, NumPy
+
+📊 **What I'm Working On**
+- Cleaning and transforming datasets.
+- Performing data analysis using SQL and Python.
+- Creating interactive dashboards in Power BI.
+- Building end-to-end data analytics projects.
+
+🎯 **My Goal**
+
+To develop strong analytical and problem-solving skills and build a career as a Data Analyst.
+
+📫 **Connect With Me**
+- LinkedIn: https://www.linkedin.com/in/disha-kshirsagar-435212330/
+- GitHub: [Your GitHub Profile URL]
+
+---
+
+⭐ Thanks for visiting my profile!
