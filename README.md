@@ -1,7 +1,7 @@
 # Hi there, it's Disha! 👋
 
 ### Aspiring Data Analyst | Turning Data into Insights
-
+---
 I'm an aspiring Data Analyst passionate about exploring data, identifying patterns, and transforming raw data into meaningful insights that support better business decisions.
 
 🌱 **Currently Learning**
