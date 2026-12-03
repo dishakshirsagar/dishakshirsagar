@@ -29,7 +29,7 @@ To develop strong analytical and problem-solving skills and build a career as a 
 
 📫 **Connect With Me**
 - LinkedIn: https://www.linkedin.com/in/disha-kshirsagar-435212330/
-- GitHub: [Your GitHub Profile URL]
+- GitHub: https://github.com/dishakshirsagar
 
 ---
 
