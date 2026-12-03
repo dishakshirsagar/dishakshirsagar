@@ -1,4 +1,4 @@
-# Hi, I'm Disha! 👋
+# Hi there, I'm Disha! 👋
 
 ### Aspiring Data Analyst | Turning Data into Insights
 
